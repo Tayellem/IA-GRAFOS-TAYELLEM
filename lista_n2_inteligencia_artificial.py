@@ -428,24 +428,6 @@ Também pode causar a reexpansão dos nós.
 
 💬 Sugestão: use exemplos de mapas, jogos, sistemas de busca ou árvores sintáticas.
 
-Insira suas respostas aqui
-"""
 
 
-
-"""**Entrega**
-
-Crie um repositório público chamado ia-grafos-seu-nome.
-
-Envie para o repositório o arquivo ia_grafos_buscas.ipynb.
-
-Submeta o link do repositório no ambiente da disciplina **Portal Digital Fametro.**.
-
-**Integridade Acadêmica**
-
-1. O trabalho é individual.
-2. Discussões conceituais são permitidas, mas o código deve ser inteiramente autoral.
-3. Verificações de similaridade serão aplicadas a todas as submissões.
-4. Busque e estude os algoritmos através de pesquisas na internet, livros, slides da disciplina.
-"""
 
